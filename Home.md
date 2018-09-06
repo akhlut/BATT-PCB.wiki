@@ -37,3 +37,4 @@ Now the fun begins!  You should really [read this thread in its entirety](https:
 
 I kinda went a different way and machined my tabs.  If I had to do it over again I wouldn't - I'd simply buy the nickel strip and spot weld away.  But you've made it this far, so enjoy my folly.
 
+/more to come!
