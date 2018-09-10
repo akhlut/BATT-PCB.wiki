@@ -1,5 +1,18 @@
 Welcome to the BATT-PCB wiki!
 
+Why use a battery-backer PCB?  Well, there are alot of advantages!
+
+1) Flexibility - the packs are inter-connected with flexible wiring and not a monolithic block, so the pack can flex with the board as needed.
+
+2) Safety - using a PCB allow you to implement cell-level fusing, dramatically reducing the chance of a thermal runaway due to a bad cell in a p-group.
+
+3) Modularity - Repairing a battery is simple - undo 3 connections to the bad p-group (serial in, serial out, balance) and remove it. Replace it with a new p-group, re-make the connections (serial in, serial out, balance) and you're on your way.
+
+_But how do it do?_
+
+Is easy!
+
+
 **Step 1**: Choose a PCB and get it made from by a fab house of your choosing.
 
 _Example:  I had these made up for my first build._
