@@ -72,18 +72,18 @@ If you have a 3D printer i highly recommend making a jig so your terminals are s
 The jig
 ![](https://i.imgur.com/jPg60Q5.jpg)
 
-First one down!
+Lining up the first victim.
 ![](https://i.imgur.com/LcfIMiX.jpg)
 
-Use the jig to align the second one.
+First one down!
 ![](https://i.imgur.com/S8c7Xdf.jpg)
 
-All tacked into place!
+Use the jig to align the second one.
 ![](https://i.imgur.com/b5gvvYs.jpg)
 
-Welded!
+All tacked into place!
 ![](https://i.imgur.com/CerUUnU.jpg)
 
-
-
+Welded!
+![](https://i.imgur.com/iVMJsKX.jpg)
 /more to come!
