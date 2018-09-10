@@ -86,4 +86,51 @@ All tacked into place!
 
 Welded!
 ![](https://i.imgur.com/iVMJsKX.jpg)
+
+**PRO TIP!**  
+
+_Batteries don't like heat.  That's why we use a spot welder instead of soldering the terminals onto the batteries.  But spot welders generate heat too!  After all, it's like a miniature sun for a fraction of a second.  So do a single spot-weld on one battery and move onto the next.  Once each battery in the p-group has a weld circle back to the first battery and start over._
+
+So now the tabs need to be bent over so we can solder fuses to them.  I used a piece of 1.75mm 3D printer filament as a guide, but you can use anything - just try to use something non-conductive as accidents can happen!
+
+Filament is ready to go.
+![](https://i.imgur.com/dKqCYN7.jpg)
+
+Bend the first and last tabs in the p-group to hold the filament.
+![](https://i.imgur.com/BZQRj6V.jpg)
+
+Bend the rest of the tabs over.
+![](https://i.imgur.com/8aCsmtj.jpg)
+
+Profile shot.
+![](https://i.imgur.com/16GbSDD.jpg)
+
+So now that the positive tabs are on, let's solder up the fuses!
+
+First, get some liquid flux...
+![](https://i.imgur.com/Wx1Gdi5.jpg)
+
+...and put a drop on each tab.
+![](https://i.imgur.com/goNZSkL.jpg)
+
+Then, as quickly as humanly possible heat the tab and get a pool of solder on there.  Once the solder forms a pool remove the soldering iron and blow on the terminal to cool it down.  You should be able to do a single tab in under 5 seconds.
+![](https://i.imgur.com/VvPNckF.jpg)
+
+Let the p-group cool completely before moving onto the next step.  Do this by performing the same process to the next p-group until all of them have solder pools on their tabs.
+
+Now let's add the fuse wire.  Do not clip the fuse wire then try to attach it to the tab - you will burn yourself.  Instead, place the tip of the fuse wire onto the pool of solder and use your soldering iron to press the wire into the solder pool.  Ensure that the entire solder pool returns to a liquid state before removing the iron.  This should take about 5 seconds.  Blow on the tab to solidify the pool and fix the wire to the tab.  The wire may become hot as you hold it - that's normal as it is sinking the heat into the wire and away from the battery.  Once the wire is cool to the touch clip it and move onto the next terminal.
+
+![](https://i.imgur.com/Ejfo9fw.jpg)
+
+![](https://i.imgur.com/z5fP0ES.jpg)
+
+OK, the fuse wires are on the tabs!  Progress!  Now let's fold them over onto the positive bus.
+![](https://i.imgur.com/0Ehm5Hp.jpg)
+
+Let's clean up their lengths so they're uniform.
+![](https://i.imgur.com/wQ00uTy.jpg)
+
+
+
+
 /more to come!
