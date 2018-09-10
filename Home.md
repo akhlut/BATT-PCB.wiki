@@ -130,7 +130,17 @@ OK, the fuse wires are on the tabs!  Progress!  Now let's fold them over onto th
 Let's clean up their lengths so they're uniform.
 ![](https://i.imgur.com/wQ00uTy.jpg)
 
+Set aside the p-group and move onto the next.
 
+Once you have all the p-groups complete we can finish the fuses.  
+
+Add a drop of flux to the PCB beneath the fuse - some of the flux may wick to the edge of the PCB, this is OK.
+
+![](https://i.imgur.com/OVunaBw.jpg)
+
+Using the soldering iron, press the fuse down to the PCB and feed solder into the wire/PCB joint - NOT the wire/soldering iron joint.  Liquid solder should flow onto the PCB and wick onto the wire.  Once you have a pool of solder use a tool to hold the fuse down against the PCB and remove the soldering iron.  Blow on the joint to cool it.  Repeat until the p-group is complete.
+
+![](https://i.imgur.com/ZUxEXE0.jpg)
 
 
 /more to come!
