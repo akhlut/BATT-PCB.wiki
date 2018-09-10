@@ -53,4 +53,10 @@ Now the fun begins!  You should really [read this thread in its entirety](https:
 
 I kinda went a different way and machined my tabs.  If I had to do it over again I wouldn't - I'd simply buy the nickel strip and spot weld away.  But you've made it this far, so enjoy my folly.
 
+First things first!  ADD FISHPAPER INSULATORS TO THE POSITIVE END OF THE BATTERIES.  I know it's tedious, just do it, and make sure all your packs have them installed before moving on to the next step!  If you don't have them just search ebay or amazon, just search '18650 insulator ring'.
+
+Don't be a dumbass like me and forget to add them!
+
+![D'oh!](https://i.imgur.com/lJLJlhS.jpg)
+
 /more to come!
