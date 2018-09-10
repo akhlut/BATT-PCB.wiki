@@ -30,6 +30,8 @@ _Example:  I had these made up for my first build._
 
 ![Front](https://i.imgur.com/BPJrh9H.jpg)
 
+_Kopeng im ta natingeng!_
+
 ![Back](https://i.imgur.com/VeMvo0N.jpg)
 
 _You may notice the holes marked 'BAL' - they were for JST connectors but I decided against using them._
