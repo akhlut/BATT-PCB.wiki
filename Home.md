@@ -13,6 +13,15 @@ _But how do it do?_
 Is easy!
 
 ***
+DISCLAIMER
+
+Use the following at you're own risk.  I'm not advocating that you do this, at all, ever.  I'm just showing you what I did.  Because, in the end, I know this:
+
+![](https://i.imgur.com/yjeqYZY.jpg)
+
+And you do stupid stuff.
+
+***
 
 
 **Step 1**: Choose a PCB and get it made from by a fab house of your choosing.
