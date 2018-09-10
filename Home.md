@@ -19,7 +19,7 @@ _**Use the following at you're own risk.  I'm not advocating that you do this, a
 
 _**![](https://i.imgur.com/yjeqYZY.jpg)**_
 
-_**And you do stupid stuff.  You'll probably burn your house down and kill not only yourself but your entire family because you're a god-damned moron.  **_
+_**And you do stupid stuff.  You'll probably burn your house down and kill not only yourself but your entire family because you're a god-damned moron.**_
 
 _**You've been warned.**_
 
