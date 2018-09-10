@@ -32,7 +32,8 @@ Typical fab specs:
 ***
 
 **Step 2**: Glue up your cells
-The PCB's com in handy here.  Make sure you have the polarity correct then wrap a rubber band around the p-group of batteries and the PCB.  Flatten them out and arrange so they're parallel.  Use spare PCB's to hold the batteries in place while you tack them together with hot glue.  Align the p-group to the PCB and tack in place.
+
+The PCB's come in handy here.  Make sure you have the polarity correct then wrap a rubber band around the p-group of batteries and the PCB.  Flatten them out and arrange so they're parallel.  Use spare PCB's to hold the batteries in place while you tack them together with hot glue.  Align the p-group to the PCB and tack in place.
 
 ![Gluing them up!](https://i.imgur.com/VC6TBke.jpg)
 
