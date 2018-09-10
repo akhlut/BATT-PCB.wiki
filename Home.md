@@ -13,13 +13,13 @@ _But how do it do?_
 Is easy!
 
 ***
-DISCLAIMER
+_**DISCLAIMER**_
 
-Use the following at you're own risk.  I'm not advocating that you do this, at all, ever.  I'm just showing you what I did.  Because, in the end, I know this:
+_**Use the following at you're own risk.  I'm not advocating that you do this, at all, ever.  I'm just showing you what I did.  Because, in the end, I know this:**_
 
-![](https://i.imgur.com/yjeqYZY.jpg)
+_**![](https://i.imgur.com/yjeqYZY.jpg)**_
 
-And you do stupid stuff.
+_**And you do stupid stuff.**_
 
 ***
 
