@@ -59,4 +59,31 @@ Don't be a dumbass like me and forget to add them!
 
 ![D'oh!](https://i.imgur.com/lJLJlhS.jpg)
 
+What an idiot.
+
+![Better!](https://i.imgur.com/20ARIu2.jpg)
+
+That's better!
+
+So you'll probably be using nickel strips, but I've got these custom tabs.  Idea is the same, just a different implementation.
+
+If you have a 3D printer i highly recommend making a jig so your terminals are straight, otherwise they'll turn out like a set of awful-looking teeth!
+
+The jig
+![](https://i.imgur.com/jPg60Q5.jpg)
+
+First one down!
+![](https://i.imgur.com/LcfIMiX.jpg)
+
+Use the jig to align the second one.
+![](https://i.imgur.com/S8c7Xdf.jpg)
+
+All tacked into place!
+![](https://i.imgur.com/b5gvvYs.jpg)
+
+Welded!
+![](https://i.imgur.com/CerUUnU.jpg)
+
+
+
 /more to come!
