@@ -12,6 +12,8 @@ _But how do it do?_
 
 Is easy!
 
+***
+
 
 **Step 1**: Choose a PCB and get it made from by a fab house of your choosing.
 
