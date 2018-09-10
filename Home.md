@@ -142,5 +142,20 @@ Using the soldering iron, press the fuse down to the PCB and feed solder into th
 
 ![](https://i.imgur.com/ZUxEXE0.jpg)
 
+Fuses are DONE!  YAY!
 
-/more to come!
+But, I can hear you saying to yourself...'Hey, there are negative terminals already attached in those last two photos, what gives!"
+
+Well, yes there are.  And I'm telling you - don't be like me and jump ahead!  Be safe!  Get the positive side 100% complete FIRST, then come back and do the negative side.  Why?  Well, if something accidentally shorts the fuse will blow!  That's why we're doing this in the first place - SAFETY!  And we should build safety protocols into the construction of these packs as well!
+
+Moving on.  Now we can do the negative terminals and make these p-groups live.  This is a very straight-forward process, just:
+
+1) Cut the strips to length.
+1a) If you want to, make a bending jig to make all the terminals have the same length at the bend.
+2) Tack them into place.
+3) Weld the batteries one weld at a time to avoid heat-build up at the terminal.
+
+![](https://i.imgur.com/e2bC1WR.jpg)
+
+And that's it!  You've done the hard part!  Now to hook them up.  But that princess is in a different castle!
+
