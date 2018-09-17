@@ -122,6 +122,26 @@ Profile shot.
 
 So now that the positive tabs are on, let's solder up the fuses!
 
+But before we get into that, consider the chart [here.](https://www.powerstream.com/wire-fusing-currents.htm)  Depending on the size of the p-group and the current output of the batteries is the best way to find an appropriate wire AWG to act as a fuse.  
+
+Thought experiment time!  
+
+Let's say you want to use Samsung 30Q.  The have a continuous output of 15A, with a supposed peak of 20A. A 24AWG fuse is rated at 29.2A, that's 194% of continuous load and 146% of peak load.  That's about as perfect as you can get for fusing.  A dead short across a cell will 29.2A to blow this fuse.  If you're running a 5p-group with a single dead cell that's 60A (4*15A) of headroom to rush in and blow this fuse, a safety factor of 2.05 - that's good!  If you're running a 4p-group with a single dead cell that's 45A (3*15A), a safety factor 1.54 - that's good!
+
+If you're running a 3p group it becomes a little more interesting.  Assuming a dead short on a single cell that's 30A (2*15A) to blow a 29.2A fuse.  That's some razors-thin safety factor right there, 1.03!  25AWG might be a better choice in this instance!  It has a fusing current of 24.5A, 163% of continuous load and 122% of peak load.  The safety factor of 25AWG is 1.22, which is meh.  You want a safety factor greater than 1.5.  Possible lesson here: cell-level fusing below 4p is not robust.
+
+I can hear it in your head! "But wait!  You're using continuous discharge instead of peak when calculating the inrush current!"  Yes!  You're right!  Why?  Because safety.  I'm using continuous discharge instead of peak because I'm being conservative and we're talking about human lives here.  There may be a variety of reasons that limit the ability of a pack to produce the desired current (heat, damage, degradation, etc).  I'd rather use the known continuous output than hope I can get a back of the napkin 'maximum.'
+
+But what happens if I choose a heavier wire, like 22AWG?  More is better, yes?
+
+Let's see.
+
+Let's start at 5p and 30Q.  22AWG has a fusing current of 41.5A.  That's a continuous load of 277% and a peak load of 208%!  That's waaaaaaay too high.  And the safety factor looks bad too!  It's only 1.45!
+
+Let's talk about 4p and 30q.  This 
+
+But I've already made something for you to play with!  Check it out [here](https://docs.google.com/spreadsheets/d/1nhcrLE_z4jtsu0QhpxDCw249fO8yusu5JsRnDOvCwlo/copy).
+
 First, get some liquid flux...
 ![](https://i.imgur.com/Wx1Gdi5.jpg)
 
