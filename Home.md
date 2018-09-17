@@ -130,7 +130,7 @@ How big should the fuses be?  Well, 200% of continuous load and 150% of peak loa
 
 Thought experiment time!  
 
-Let's say you want to use Samsung 30Q.  The have a continuous output of 15A, with a supposed peak of 20A. A 24AWG fuse is rated at 29.2A, that's 194% of continuous load and 146% of peak load.  That's about as perfect as you can get for fusing.  A dead short across a cell will draw 29.2A to blow the cell fuse.  If you're running a 5p-group with a single dead cell that's 60A (4@15A) of inrush current to blow this fuse, a safety factor of 2.05 - that's good!  If you're running a 4p-group with a single dead cell that's 45A (3@15A), a safety factor 1.54 - that's OK.
+Let's say you want to use Samsung 30Q.  The have a continuous output of 15A, with a supposed peak of 20A. A 24AWG fuse is rated at 29.2A, that's 194% of continuous load and 146% of peak load.  A dead short across a cell will draw 29.2A to blow the cell fuse.  If you're running a 5p-group with a single dead cell that's 60A (4@15A) of inrush current to blow this fuse, a safety factor of 2.05 - that's good!  If you're running a 4p-group with a single dead cell that's 45A (3@15A), a safety factor 1.54 - that's OK.
 
 If you're running a 3p group it becomes a little more interesting.  Assuming a dead short on a single cell that's 30A (2@15A) to blow a 29.2A fuse.  That's some razors-thin safety factor right there, 1.03!  25AWG might be a better choice in this instance!  It has a fusing current of 24.5A, 163% of continuous load and 122% of peak load.  The safety factor of 25AWG is 1.22, which is meh.  You want a safety factor greater than 1.5.  Possible lesson here: cell-level fusing below 4p is not robust.
 
