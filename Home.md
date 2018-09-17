@@ -70,7 +70,7 @@ First things first!  ADD FISHPAPER INSULATORS TO THE POSITIVE END OF THE BATTERI
 
 Don't be a dumbass like me and forget to add them!
 
-![D'oh!](https://i.imgur.com/lJLJlhS.jpg)
+![D'oh!](https://i.imgur.com/9BfTzK8.jpg)
 
 What an idiot.
 
