@@ -1,5 +1,11 @@
 Welcome to the BATT-PCB wiki!
 
+You've probably read threads like [this](https://www.electric-skateboard.builders/t/ollinboards-cell-level-fuse/7392) and [this](https://www.electric-skateboard.builders/t/fishpaper-and-cell-level-fusing-use-it/35026).  Good!  If not, you should and absorb some wisdom.
+
+Check out Ernesto's (@Kaly) work [here](https://www.instagram.com/nyc.kaly/?hl=en).
+
+And much thanks to @Blasto for pioneering this work!
+
 Why use a battery-backer PCB?  Well, there are alot of advantages!
 
 1) Flexibility - the packs are inter-connected with flexible wiring and not a monolithic block, so the pack can flex with the board as needed.
