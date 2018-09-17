@@ -4,7 +4,7 @@ You've probably read threads like [this](https://www.electric-skateboard.builder
 
 Check out Ernesto's (@Kaly) work [here](https://www.instagram.com/nyc.kaly/?hl=en).
 
-And much thanks to @Blasto for pioneering this work!
+And much thanks to @Blasto for pioneering this work and feedback!
 
 Why use a battery-backer PCB?  Well, there are alot of advantages!
 
@@ -128,11 +128,11 @@ Profile shot.
 
 So now that the positive tabs are on, let's solder up the fuses!
 
-FUSE DISCUSSION!
+_**FUSE DISCUSSION!**_
 
 Consider [this chart.](https://www.powerstream.com/wire-fusing-currents.htm)  Depending on the size of the p-group and the current output of the batteries we need to find an appropriate wire AWG to act as a fuse.  
 
-How big should the fuses be?  Well, 200% of continuous load and 150% of peak load should be good.  But that's not the only thing we should consider.  How reliably will this pack blow a fuse if a short occurs?  For that we need to talk about Safety Factor.  How much current is available in a pack if an element or elements of the p-group fails?  We want this to be well above 1, and anything north of 2 should be good.  Anything below 1 means that the pack is incapable of blowing a single fuse and that a thermal runaway is possible!  This is BAD, and what we're hoping to avoid!
+How big should the fuses be?  Well, 200% of continuous load and 150% of peak load should be good.  But that's not the only thing we should consider.  How reliably will this pack blow a fuse if a short occurs?  For that we need to talk about Safety Factor.  How much current is available in a pack if an element or elements of the p-group fails?  We want Safety Factor to be 2 or above.  Anything below 1 means that the pack is incapable of blowing a single fuse and that a thermal runaway is possible!  This is BAD, and what we're hoping to avoid!  Remember - these fuses are essentially resistive heating elements that fail at a certain temperature!  We want to have as high a safety factor as possible, balancing safety against performance so we don't heat the fuses up unnecessarily!
 
 Thought experiment time!  
 
