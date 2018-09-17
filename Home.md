@@ -48,6 +48,8 @@ Typical fab specs:
 
 The PCB's come in handy here.  Make sure you have the polarity correct then wrap a rubber band around the p-group of batteries and the PCB.  Flatten them out and arrange so they're parallel.  Use spare PCB's to hold the batteries in place while you tack them together with hot glue.  Align the p-group to the PCB and tack in place.
 
+So I've made a faux-pas here.  Apparently, hot glue is a no-no.  Better to use silicone as a way to attach the cells together.  I didn't know this at the time - see, I'm an idiot.  Remember that disclaimer above?  Take it seriously.
+
 ![Gluing them up!](https://i.imgur.com/VC6TBke.jpg)
 
 Once the glue is cool remove the rubber band and add more glue between the cells and between the cells and the PCB to increase the strength of the pack.
