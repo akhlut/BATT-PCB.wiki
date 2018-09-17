@@ -52,7 +52,7 @@ So I've made a faux-pas here.  Apparently, hot glue is a no-no.  Better to use s
 
 ![Gluing them up!](https://i.imgur.com/VC6TBke.jpg)
 
-Once the glue is cool remove the rubber band and add more glue between the cells and between the cells and the PCB to increase the strength of the pack.
+Once the adhesive is set remove the rubber band and add more adhesive between the cells and between the cells and the PCB to increase the strength of the pack.
 
 ![Bottom](https://i.imgur.com/gpmZS5K.jpg)
 
