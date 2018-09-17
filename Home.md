@@ -122,15 +122,17 @@ Profile shot.
 
 So now that the positive tabs are on, let's solder up the fuses!
 
-But before we get into that, consider the chart [here.](https://www.powerstream.com/wire-fusing-currents.htm)  Depending on the size of the p-group and the current output of the batteries is the best way to find an appropriate wire AWG to act as a fuse.  
+FUSE DISCUSSION!
+
+Consider [this chart.](https://www.powerstream.com/wire-fusing-currents.htm)  Depending on the size of the p-group and the current output of the batteries we need to find an appropriate wire AWG to act as a fuse.  
+
+How big should the fuses be?  Well, 200% of continuous load and 150% of peak load should be good.  But that's not the only thing we should consider.  How reliably will this pack blow a fuse if a short occurs?  For that we need to talk about Safety Factor.  How much current is available in a pack if an element or elements of the p-group fails?  We want this to be well above 1, and anything north of 2 should be good.  Anything below 1 means that the pack is incapable of blowing a single fuse and that a thermal runaway is possible!  This is BAD, and what we're hoping to avoid!
 
 Thought experiment time!  
 
-Let's say you want to use Samsung 30Q.  The have a continuous output of 15A, with a supposed peak of 20A. A 24AWG fuse is rated at 29.2A, that's 194% of continuous load and 146% of peak load.  That's about as perfect as you can get for fusing.  A dead short across a cell will 29.2A to blow this fuse.  If you're running a 5p-group with a single dead cell that's 60A (4*15A) of headroom to rush in and blow this fuse, a safety factor of 2.05 - that's good!  If you're running a 4p-group with a single dead cell that's 45A (3*15A), a safety factor 1.54 - that's good!
+Let's say you want to use Samsung 30Q.  The have a continuous output of 15A, with a supposed peak of 20A. A 24AWG fuse is rated at 29.2A, that's 194% of continuous load and 146% of peak load.  That's about as perfect as you can get for fusing.  A dead short across a cell will draw 29.2A to blow the cell fuse.  If you're running a 5p-group with a single dead cell that's 60A (4*15A) of inrush current to blow this fuse, a safety factor of 2.05 - that's good!  If you're running a 4p-group with a single dead cell that's 45A (3*15A), a safety factor 1.54 - that's OK.
 
 If you're running a 3p group it becomes a little more interesting.  Assuming a dead short on a single cell that's 30A (2*15A) to blow a 29.2A fuse.  That's some razors-thin safety factor right there, 1.03!  25AWG might be a better choice in this instance!  It has a fusing current of 24.5A, 163% of continuous load and 122% of peak load.  The safety factor of 25AWG is 1.22, which is meh.  You want a safety factor greater than 1.5.  Possible lesson here: cell-level fusing below 4p is not robust.
-
-I can hear it in your head! "But wait!  You're using continuous discharge instead of peak when calculating the inrush current!"  Yes!  You're right!  Why?  Because safety.  I'm using continuous discharge instead of peak because I'm being conservative and we're talking about human lives here.  There may be a variety of reasons that limit the ability of a pack to produce the desired current (heat, damage, degradation, etc).  I'd rather use the known continuous output than hope I can get a back of the napkin 'maximum.'
 
 But what happens if I choose a heavier wire, like 22AWG?  More is better, yes?
 
@@ -138,9 +140,21 @@ Let's see.
 
 Let's start at 5p and 30Q.  22AWG has a fusing current of 41.5A.  That's a continuous load of 277% and a peak load of 208%!  That's waaaaaaay too high.  And the safety factor looks bad too!  It's only 1.45!
 
-Let's talk about 4p and 30q.  This 
+Let's talk about 4p, 30q with 22AWG.  This starts to get dangerous.  The safety factor here is 1.08.  That's thin, too damn thin!
 
-But I've already made something for you to play with!  Check it out [here](https://docs.google.com/spreadsheets/d/1nhcrLE_z4jtsu0QhpxDCw249fO8yusu5JsRnDOvCwlo/copy).
+And let's go to 3p, 30Q with 22AWG.  This is outright dangerous.  The safety factor is below 1!  This means that this pack is INCAPABLE of blowing a fuse and will thermal runaway on you!!!  NO BUENO!
+
+I can hear it in your head! "But wait!  You're using continuous discharge instead of peak when calculating the inrush current!"  Yes!  You're right!  Why?  Because safety.  I'm using continuous discharge instead of peak because I'm being conservative and we're talking about human lives here.  There may be a variety of reasons that limit the ability of a pack to produce the desired current (heat, damage, degradation, etc).  
+
+Lastly, let's talk about the ABSOLUTE MAX current in your VESC.  This setting needs to be looked at.  Normally this is 130A.  Let's assume a 5p pack again.  130A/5 = 26A.  Damn, that's awfully close to the 130A ABSOLUTE MAX.  89% in fact.  It might be a good idea to turn this down a bit so that the ABSOLUTE MAX current is at or below 80% of the fuse rating.  In this example, if I change the ABSOLUTE MAX to 115A that puts me at a comfortable 23A, 79% of the fuse rating.  
+
+Let's look at a 4p pack.  At 130A each fuse will have to carry 32.5A of current.  That's 111% of the fuse rating!  If the current draw is short enough then it should be OK, but you want this pack to last and we're talking about safety here!  Maybe turn that ABSOLUTE MAX down to 95A, that's 24A per fuse, well within the fuse rating!
+
+Damn, all this math.  I don't want to do that shit, I just want to build!
+
+Lucky you! I've already made something for you to play with!  Check it out [here](https://docs.google.com/spreadsheets/d/1nhcrLE_z4jtsu0QhpxDCw249fO8yusu5JsRnDOvCwlo/copy).
+
+So, now you've selected your fuse wire!  Great!  Let's move on to the getting the fuses put in place!
 
 First, get some liquid flux...
 ![](https://i.imgur.com/Wx1Gdi5.jpg)
